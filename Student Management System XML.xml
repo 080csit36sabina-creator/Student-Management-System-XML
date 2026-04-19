@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<program>
+    <title>Student Management System</title>
+    <description>
+        This XML file represents a simple student management system 
+        that stores basic information about students such as name, age, and course.
+    </description>
+
+    <students>
+        <student>
+            <name>Sabina</name>
+            <age>20</age>
+            <course>Computer Science</course>
+        </student>
+
+        <student>
+            <name>Ram</name>
+            <age>22</age>
+            <course>Information Technology</course>
+        </student>
+    </students>
+</program>
